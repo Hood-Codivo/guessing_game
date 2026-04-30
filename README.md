@@ -25,3 +25,4 @@ Please input your guess.
 You guessed: 37
 You win!
 ```
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cfd746b7-e91f-41fd-8098-1ac5e97da596" />
